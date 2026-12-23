@@ -35,10 +35,10 @@ PhD student in mathematics at **Texas A&M** · from Kalman filters to Banach spa
 | :-- | :-- | :-: |
 | [**xLSTM-and-mLSTM**](https://github.com/NISCHALPI/xLSTM-and-mLSTM) | sLSTM and mLSTM in PyTorch | ![stars](https://img.shields.io/github/stars/NISCHALPI/xLSTM-and-mLSTM?style=flat&label=%E2%98%85) |
 | [**diff-kalman**](https://github.com/NISCHALPI/diff-kalman) | Kalman filters that learn their own noise | ![stars](https://img.shields.io/github/stars/NISCHALPI/diff-kalman?style=flat&label=%E2%98%85) |
-| [**Navigator**](https://github.com/NISCHALPI/Navigator) | From raw GNSS signals to position and velocity | ![stars](https://img.shields.io/github/stars/NISCHALPI/Navigator?style=flat&label=%E2%98%85) |
-| [**fbooks**](https://github.com/NISCHALPI/fbooks) | Your own shared library, in Rust and SvelteKit | ![stars](https://img.shields.io/github/stars/NISCHALPI/fbooks?style=flat&label=%E2%98%85) |
-| [**alpaca-cli**](https://github.com/NISCHALPI/alpaca-cli) | Trading from the terminal, dashboard included | ![stars](https://img.shields.io/github/stars/NISCHALPI/alpaca-cli?style=flat&label=%E2%98%85) |
-| [**Docker-HPC**](https://github.com/NISCHALPI/Docker-HPC) | A Slurm cluster on your laptop | ![stars](https://img.shields.io/github/stars/NISCHALPI/Docker-HPC?style=flat&label=%E2%98%85) |
+| [**Navigator**](https://github.com/NISCHALPI/Navigator) | From raw GNSS signals to position and velocity |  |
+| [**fbooks**](https://github.com/NISCHALPI/fbooks) | Your own shared library, in Rust and SvelteKit |  |
+| [**alpaca-cli**](https://github.com/NISCHALPI/alpaca-cli) | Trading from the terminal, dashboard included |  |
+| [**Docker-HPC**](https://github.com/NISCHALPI/Docker-HPC) | A Slurm cluster on your laptop |  |
 
 ### 📚 Also published
 
