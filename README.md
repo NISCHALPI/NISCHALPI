@@ -1,53 +1,29 @@
-<div align="center">
+# Nischal Bhattarai
 
-# Hi, I'm Nischal 👋
+**Machine learning, state estimation and scientific computing**
 
-### I prove theorems, and I write code.
+PhD student in mathematics at Texas A&M. Previously built neural-network-aided Kalman filters for GNSS positioning at the University of Alabama's PNTF Lab, and worked as a high performance computing developer for the university's IT office.
 
-PhD student in mathematics at **Texas A&M** · from Kalman filters to Banach spaces
+[Website](https://nischalpi.github.io) · [CV](https://nischalpi.github.io/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/nischalx/) · [ORCID](https://orcid.org/0009-0009-5037-9307)
 
-[![Website](https://img.shields.io/badge/Website-nischalpi.github.io-1f6feb?style=for-the-badge)](https://nischalpi.github.io)
-[![arXiv](https://img.shields.io/badge/arXiv-2612.19556-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.19556)
-[![ORCID](https://img.shields.io/badge/ORCID-profile-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-5037-9307)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/nischalx/)
+## Technical skills
 
-</div>
+- **Languages:** Python, C++, Rust
+- **Machine learning:** PyTorch, scikit-learn
+- **Infrastructure:** Docker, Slurm, HPC
 
----
+## Selected projects
 
-### 📐 Latest result
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| [xLSTM-and-mLSTM](https://github.com/NISCHALPI/xLSTM-and-mLSTM) | sLSTM and mLSTM recurrent layers from the xLSTM architecture | PyTorch |
+| [diff-kalman](https://github.com/NISCHALPI/diff-kalman) | Differentiable Kalman filter that learns noise parameters by gradient descent | PyTorch |
+| [Navigator](https://github.com/NISCHALPI/Navigator) | GNSS data processing, positioning and velocity estimation | Python |
+| [fbooks](https://github.com/NISCHALPI/fbooks) | Self-hosted, invite-only PDF and EPUB library | Rust, PostgreSQL, SvelteKit |
+| [alpaca-cli](https://github.com/NISCHALPI/alpaca-cli) | Command-line client and terminal dashboard for the Alpaca Trading API | Python |
+| [Docker-HPC](https://github.com/NISCHALPI/Docker-HPC) | Multi-node Slurm cluster with LDAP and a shared filesystem | Docker, Slurm |
 
-> There is an equivalent norm on $\ell_2$ under which **no three nonzero vectors** form a monotone basic sequence.
+## Publications
 
-[Read the paper →](https://arxiv.org/abs/2612.19556)
-
-### 🧭 What I think about
-
-| Mathematics | Computing |
-| :-- | :-- |
-| Functional analysis | Machine learning |
-| Harmonic analysis | State estimation |
-| Differential geometry | Scientific computing and HPC |
-
-### 🚀 Things I've built
-
-| Project | Why you might care | Stars |
-| :-- | :-- | :-: |
-| [**xLSTM-and-mLSTM**](https://github.com/NISCHALPI/xLSTM-and-mLSTM) | sLSTM and mLSTM in PyTorch | ![stars](https://img.shields.io/github/stars/NISCHALPI/xLSTM-and-mLSTM?style=flat&label=%E2%98%85) |
-| [**diff-kalman**](https://github.com/NISCHALPI/diff-kalman) | Kalman filters that learn their own noise | ![stars](https://img.shields.io/github/stars/NISCHALPI/diff-kalman?style=flat&label=%E2%98%85) |
-| [**Navigator**](https://github.com/NISCHALPI/Navigator) | From raw GNSS signals to position and velocity |  |
-| [**fbooks**](https://github.com/NISCHALPI/fbooks) | Your own shared library, in Rust and SvelteKit |  |
-| [**alpaca-cli**](https://github.com/NISCHALPI/alpaca-cli) | Trading from the terminal, dashboard included |  |
-| [**Docker-HPC**](https://github.com/NISCHALPI/Docker-HPC) | A Slurm cluster on your laptop |  |
-
-### 📚 Also published
-
-[Hybrid Filtering Technique for Accurate GNSS State Estimation](https://doi.org/10.3390/rs17091552), with J. Verma and T. N. Bandi. *Remote Sensing*, 2025.
-
----
-
-<div align="center">
-
-💬 Got a nice problem in analysis or estimation? [Come say hello](https://nischalpi.github.io).
-
-</div>
+- [Hybrid Filtering Technique for Accurate GNSS State Estimation](https://doi.org/10.3390/rs17091552). J. Verma, N. Bhattarai, T. N. Bandi. *Remote Sensing*, 2025.
+- [An equivalent norm on ℓ₂ without monotone basic sequences](https://arxiv.org/abs/2612.19556). N. Bhattarai. arXiv preprint, 2026.
